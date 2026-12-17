@@ -1,0 +1,13 @@
+id,target_endpoint,input_value,description
+B01,login,dewi.m@email.com,Email member valid dari database bioskop_vvi
+B02,login,andi.s@email.com,Email member standar dengan titik
+B03,login,conan.o'brien@email.com,Nama belakang berapostrof (O'Brien)
+B04,login,d'artagnan@email.com,Awalan apostrof tunggal
+B05,login,citra.l+promo@email.com,Email dengan tanda plus
+B06,login,jean-luc.picard@email.com,Email dengan tanda hubung
+B07,search,Memento,Judul film standar satu kata di database
+B08,search,The Silence of the Lambs,Judul film multi-kata milik MBR0004
+B09,search,Schindler's List,Judul film mengandung apostrof
+B10,search,Ford v Ferrari,Judul film di tabel film
+B11,search,100% Wolf,Judul film mengandung wildcard persen
+B12,search,Se7en,Judul film alfanumerik
