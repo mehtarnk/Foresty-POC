@@ -476,7 +476,7 @@ func apiSearchHandler(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	var dsn string = "root:Mehtar2006$@tcp(127.0.0.1:3306)/bioskop_vvi?parseTime=true"
+	var dsn string = "root:@tcp(127.0.0.1:3306)/bioskop_vvi?parseTime=true"
 	var err error
 	db, err = sql.Open("mysql", dsn)
 	if err != nil {
