@@ -14,7 +14,7 @@ ightarrow$ `film` (`id_film`).
    - Kolom `SELECT` tepat 2 kolom (`f.judul_film` dan detail tiket/transaksi), sehingga payload `UNION SELECT` 2 kolom langsung bekerja pada mode *Vulnerable*.
 
 ## Cara Menjalankan
-1. Pastikan database `bioskop_vvi` dari `bioskop-vvi-SBD_2.sql` sudah terimpor di MariaDB lokal (`127.0.0.1:3306`).
+1. Pastikan database `bioskop_vvi` dari `bioskop_vvi.sql` sudah terimpor di MariaDB lokal (`127.0.0.1:3306`).
 2. Jalankan server Go di folder bundel ini:
    ```bash
    go mod tidy
